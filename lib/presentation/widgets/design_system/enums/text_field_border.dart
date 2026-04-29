@@ -1,0 +1,1 @@
+enum TextFieldBorder { outline, underline }
